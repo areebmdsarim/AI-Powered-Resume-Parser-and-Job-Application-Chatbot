@@ -1,0 +1,18 @@
+Priya Sharma
+priya.sharma@example.com
+Mobile: 9123456780
+
+Objective
+QA professional with 2 years of experience in manual and automation testing.
+
+Skills
+Manual Testing, Automation Testing, Selenium, SQL, Jira, Test Case Design, Postman
+
+Education
+Bachelor of Science in Computer Science, XYZ University, 2021
+
+Experience
+QA Engineer, SoftSolutions Inc
+Mar 2022 - Present
+- Designed and executed test cases for web applications.
+- Automated regression suite using Selenium and Python.

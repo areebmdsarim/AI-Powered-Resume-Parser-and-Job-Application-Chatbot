@@ -1,0 +1,22 @@
+John Doe
+Email: john.doe@example.com
+Phone: +91 98765 43210
+
+Summary
+Backend developer with 3 years of experience building scalable APIs.
+
+Skills
+Python, JavaScript, SQL, Git, REST API, Docker, React, Data Structures, Algorithms
+
+Education
+Bachelor of Technology in Computer Science, ABC University, 2019
+
+Experience
+Software Engineer, TechCorp
+Jan 2021 - Present
+- Built REST APIs using FastAPI and PostgreSQL.
+- Led migration to Docker-based deployments.
+
+Junior Developer, StartupX
+Jun 2019 - Dec 2020
+- Developed frontend features in React.
